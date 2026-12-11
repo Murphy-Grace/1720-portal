@@ -23,7 +23,7 @@
     <meta property="og:description" content="Welcome! Take your shoes off and stay a while" />
     <meta property="og:image" content="https://murphy-grace.github.io/1720-portal/images/opengraph.jpg" />
     <meta property="og:url" content="https://murphy-grace.github.io/1720-portal/" />
-    <meta property="og:logo" content= "https://murphy-grace.github.io/1720-portal/images/house-heart-fillFINAL.svg" />
+    <meta property="og:logo" content="https://murphy-grace.github.io/1720-portal/images/house-heart-fillFINAL.svg" />
     <meta property="og:type" content="website" />
 
 
@@ -47,30 +47,71 @@
         <img src="images/house-heart-fillFINAL.svg" alt="Site Logo" width="16" height="16">
         <span>Mary Grace Jackson</span>
         <button id="hamburger" class="hamburger" aria-label="Nav Link Button"></button>
-            <span class="hamburger"></span>
     </header>
-    <nav>
+    <nav id="navbar">
         <ul>
-            <li><a href="">About Me</a></li>
-            <li><a href="">Mug Shot</a></li>
-            <li><a href="">Assignments</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#mug">Mug Shot</a></li>
+            <li><a href="#assign">Assignments</a></li>
         </ul>
     </nav>
 
+    <main>
+        <h1>Portal Page</h1>
 
+        <div class="sbs">
+            <section>
+                <h2 id="about">About Me</h2>
+                <p>Hi everyone! My name is Mary Grace Jackson, and I'm a senior at Utah Valley University studying User
+                    Experience and Interaction Design. I'm originally from Oklahoma, and in my free time, I enjoy
+                    playing video games, reading, and spending time with friends. My design experience includes UX/UI
+                    design, web development, and user research. I'm particularly interested in how technology influences
+                    human behavior and how thoughtful design can make digital experiences more accessible and engaging.
+                </p>
+            </section>
 
+            <section>
+                <h2 id="mug">Mug Shot</h2>
+                <img src="images/mary.jpeg" width="800" height="800" alt="Mary Grace Jackson" loading="lazy">
+            </section>
+        </div>
 
+        <div class="cards" id="assign">
+            <section>
+                <h2>My Portal</h2>
+                <p>My personal portal for DWDD 1720.</p>
+                <a href="index.html">View the Assignment</a>
+            </section>
 
-    <h1>Test Font Family</h1>
+            <section>
+                <h2>Tag Along</h2>
+                <p>Coming soon!</p>
+            </section>
+
+            <section>
+                <h2>Hire Me</h2>
+                <p>Coming soon!</p>
+            </section>
+
+            <section>
+                <h2>Conference Schedule</h2>
+                <p>Coming soon!</p>
+            </section>
+        </div>
+    </main>
 
     <footer>
-        <section class="social">
-            <a href="http://127.0.0.1:5500/images/YouTube-Logo.wine.svg" target="_blank"><img src="images/YouTube-Logo.wine.svg" alt="Youtube Icon" width="16" height="16"></a>
-            <a href="http://127.0.0.1:5500/images/discord-icon.svg" target="_blank"><img src="images/discord-icon.svg" alt="Discord Icon" width="16" height="16"></a>
-            <a href="http://127.0.0.1:5500/images/logo-twitch.svg" target="_blank"><img src="images/logo-twitch.svg" alt="Twitch Icon" width="16" height="16"></a>
-            <a href="http://127.0.0.1:5500/images/TikTok-Icon.wine.svg" target="_blank"><img src="images/TikTok-Icon.wine.svg" alt="TikTok Icon" width="16" height="16"></a>
-        </section>
-        <p></p>
+        <div class="social">
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/YouTube-Logo.wine.svg"
+                    alt="YouTube Icon" width="16" height="16"></a>
+            <a href="https://discord.com/" target="_blank"><img src="images/discord-icon.svg" alt="Discord Icon"
+                    width="16" height="16"></a>
+            <a href="https://www.twitch.tv/" target="_blank"><img src="images/logo-twitch.svg" alt="Twitch Icon"
+                    width="16" height="16"></a>
+            <a href="https://www.tiktok.com/" target="_blank"><img src="images/TikTok-Icon.wine.svg" alt="TikTok Icon"
+                    width="16" height="16"></a>
+        </div>
+        <p>&copy; <span id="currentyear"></span> &bull; Mary Grace Jackson | DWDD1720</p>
     </footer>
 </body>
 
